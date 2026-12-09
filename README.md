@@ -10,14 +10,7 @@
 
 每个月看搜索词，我都想弄清一件事：大家想找的东西发生了什么变化？单看热词排名很难回答，因为同一种需求可以有很多种说法。我做了 Query Studio，让模型先给搜索词分类，再按搜索次数看各类需求的占比。碰到分错的词，我可以改一次，留给下个月复用。
 
-<details>
-<summary>看一个搜索词分类的例子</summary>
-
-举个虚构的例子。在 1,000 次搜索里，「找羽毛球搭子」出现 80 次，「想找人一起打球」出现 20 次。单看排名，后一个词很容易被略过。把它们归到「找同好」，就能看到这两种说法合计占了 10%。
-
-</details>
-
-[体验 Query Studio（免口令示例）](https://jeccychen310.github.io/Jeccychen310/query-studio.html) · [查看项目与使用说明](https://github.com/Jeccychen310/qq-query-studio)
+[打开 Query Studio（口令登录 / 访客进入）](https://qq-query-studio-vi77.onrender.com/studio.html) · [查看项目与使用说明](https://github.com/Jeccychen310/qq-query-studio)
 
 ### SoliHarmo · 一个人也能和自己合唱
 
