@@ -16,7 +16,7 @@
 
 有时，一首歌只需要在副歌的最后一个字多一个声部。SoliHarmo 把这个选择交给唱歌的人。你唱一遍主旋律，点选想加和声的歌词，再听自己的声音以另一个音高加入。和声可以轻一点、晚一点，调到喜欢的版本，就能把这次合唱存下来。
 
-[![小满的 20 秒入门：选伴奏、录一段、挑字词、配和声、听合唱](./xiaoman-20s.gif)](https://jeccychen310.github.io/SoliHarmo/)
+<a href="https://jeccychen310.github.io/SoliHarmo/"><img src="./xiaoman-20s.gif?v=2" width="520" alt="小满的合唱入门教程（1.5 倍速）：选伴奏、录一段、挑字词、配和声、听合唱"></a>
 
 [打开录音室](https://jeccychen310.github.io/SoliHarmo/) · [查看 SoliHarmo 仓库](https://github.com/Jeccychen310/SoliHarmo)
 
@@ -37,7 +37,9 @@
 
 异地的时候，我和 Yifan 给两个人做了一个可以一起回去的地方。我们把共同经历做成镇上的房子。操纵像素小人走到下一扇门，就能进入另一段回忆。你可以从公开演示里的喷泉开始逛，看看守在门口的猫，再跟着小人去开门。
 
-[看小镇游玩演示](https://github.com/Yi-town/yi-town/blob/main/docs/screenshots/demo.gif) · [查看小镇仓库](https://github.com/Yi-town/yi-town)
+<a href="https://github.com/Yi-town/yi-town/blob/main/docs/screenshots/demo.gif"><img src="./yi-town.gif" width="520" alt="像素小镇游玩实录：从喷泉走到猫咪守着的房子，敲门查看回忆"></a>
+
+[看原尺寸动图](https://github.com/Yi-town/yi-town/blob/main/docs/screenshots/demo.gif) · [查看小镇仓库](https://github.com/Yi-town/yi-town)
 
 ## 经历
 
