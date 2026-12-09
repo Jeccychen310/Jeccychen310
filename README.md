@@ -23,6 +23,8 @@
 
 有时，一首歌只需要在副歌的最后一个字多一个声部。SoliHarmo 把这个选择交给唱歌的人。你唱一遍主旋律，点选想加和声的歌词，再听自己的声音以另一个音高加入。和声可以轻一点、晚一点，调到喜欢的版本，就能把这次合唱存下来。
 
+[![小满的 20 秒入门：选伴奏、录一段、挑字词、配和声、听合唱](./xiaoman-20s.gif)](https://jeccychen310.github.io/SoliHarmo/)
+
 [打开录音室](https://jeccychen310.github.io/SoliHarmo/) · [查看 SoliHarmo 仓库](https://github.com/Jeccychen310/SoliHarmo)
 
 ### SceneDecode · 把一句灵感拆成用户场景
@@ -36,7 +38,7 @@
 
 </details>
 
-[查看 SceneDecode 项目](https://github.com/Jeccychen310/SceneDecode)
+[体验场景拆解（免登录示例）](https://jeccychen310.github.io/Jeccychen310/scene-decode.html) · [打开正式工作台（需登录）](https://product-os-analysis.onrender.com/) · [查看 SceneDecode 项目](https://github.com/Jeccychen310/SceneDecode)
 
 ### 仪见钟情 · 我和 Yifan 的像素小镇
 
