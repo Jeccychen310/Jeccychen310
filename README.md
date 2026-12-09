@@ -17,7 +17,7 @@
 
 </details>
 
-[打开工作台（需口令）](https://qq-query-studio-vi77.onrender.com/studio.html) · [查看项目与使用说明](https://github.com/Jeccychen310/qq-query-studio)
+[体验 Query Studio（免口令示例）](https://jeccychen310.github.io/Jeccychen310/query-studio.html) · [查看项目与使用说明](https://github.com/Jeccychen310/qq-query-studio)
 
 ### SoliHarmo · 一个人也能和自己合唱
 
